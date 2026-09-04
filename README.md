@@ -3,7 +3,7 @@
 A floating-pill Quickshell rice for Hyprland. pywal-driven color
 sync across Hyprland, foot, zsh, and (optionally) [qutebrowser](https://qutebrowser.org)
 
-<img width="1920" height="1080" alt="pasted file" src="https://github.com/user-attachments/assets/5b599d2f-480a-4604-a51f-11dfb904e9dc" />
+https://github.com/user-attachments/assets/033f3eeb-8d4c-405e-aa7b-40560b42fed2
 
 ## Requirements
 
